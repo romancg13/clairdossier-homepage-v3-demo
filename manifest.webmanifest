@@ -1,0 +1,65 @@
+{
+  "id": "/clairdossier-homepage-v3-demo/?app=clairdossier",
+  "name": "ClairDossier",
+  "short_name": "ClairDossier",
+  "description": "Dossiers administratifs et juridiques, clairs, structurés et suivis.",
+  "start_url": "/clairdossier-homepage-v3-demo/compte?source=application",
+  "scope": "/clairdossier-homepage-v3-demo/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#fbf9f4",
+  "theme_color": "#0d1b3d",
+  "lang": "fr",
+  "dir": "ltr",
+  "categories": [
+    "business",
+    "productivity"
+  ],
+  "icons": [
+    {
+      "src": "/clairdossier-homepage-v3-demo/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    },
+    {
+      "src": "/clairdossier-homepage-v3-demo/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/clairdossier-homepage-v3-demo/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/clairdossier-homepage-v3-demo/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Mes dossiers",
+      "url": "/clairdossier-homepage-v3-demo/compte?source=raccourci",
+      "icons": [
+        {
+          "src": "/clairdossier-homepage-v3-demo/icon-192.png",
+          "sizes": "192x192"
+        }
+      ]
+    },
+    {
+      "name": "Nouveau dossier",
+      "url": "/clairdossier-homepage-v3-demo/dossier/nouveau?source=raccourci",
+      "icons": [
+        {
+          "src": "/clairdossier-homepage-v3-demo/icon-192.png",
+          "sizes": "192x192"
+        }
+      ]
+    }
+  ]
+}
